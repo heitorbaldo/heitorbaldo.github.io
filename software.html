@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Software - Heitor Baldo</title>
+  <meta name="description" content="Open-source Python packages and notebooks by Heitor Baldo, including DigplexQ, PyPDC and PyTropical.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="site-name" href="index.html">Heitor Baldo</a>
+      <nav aria-label="Main">
+        <a href="research.html"><span>Research/Writing</span></a>
+        <a href="teaching.html"><span>Teaching/Talks</span></a>
+        <a href="software.html" aria-current="page"><span>Software</span></a>
+        <a href="cv.html"><span>CV</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1>Software</h1>
+    <nav class="toc" aria-label="On this page">
+      <b>On this page</b>
+      <div>
+        <i>Packages</i>
+        <a href="#digplexq">DigplexQ</a>
+        <a href="#pypdc">PyPDC</a>
+        <a href="#pytropical">PyTropical</a>
+        <a href="#temporalhypermotifs">TemporalHypermotifs</a>
+        <a href="#geometryspectralevo">GeometrySpectralEvo</a>
+      </div>
+      <div>
+        <i>Notebooks</i>
+        <a href="#topological-dl">Topological deep learning</a>
+        <a href="#neuroimaging">AI in neuroimaging</a>
+      </div>
+    </nav>
+
+    <h2>Python packages</h2>
+    <article class="entry" id="digplexq">
+      <h3>DigplexQ</h3>
+      <p>Computes with complexes built from directed graphs, such as directed flag complexes and path complexes. You give it an adjacency matrix and it does the rest, so there is no need to construct the complex yourself. The measures come from directed Q-analysis and currently cover lower q-adjacency. A Julia version is in development.</p>
+      <p><code>pip install digplexq</code></p>
+      <div class="links">
+        <a href="https://github.com/heitorbaldo/DigplexQ">GitHub</a>
+        <a href="https://pypi.org/project/digplexq/">PyPI (0.0.7)</a>
+      </div>
+    </article>
+    <article class="entry" id="pypdc">
+      <h3>PyPDC</h3>
+      <p>Estimates partial directed coherence and directed coherence from multivariate time series, with asymptotic statistics. It is mainly meant for brain connectivity, where it shows the direction of influence between pairs of regions or channels at each frequency.</p>
+      <p><code>pip install pypdc</code></p>
+      <div class="links">
+        <a href="https://github.com/heitorbaldo/PyPDC">GitHub</a>
+        <a href="https://pypi.org/project/pypdc/">PyPI (0.0.8)</a>
+      </div>
+    </article>
+    <article class="entry" id="pytropical">
+      <h3>PyTropical</h3>
+      <p>Tropical algebra in Python: addition, multiplication and exponentiation in the max-plus and min-plus algebras.</p>
+      <p><code>pip install pytropical</code></p>
+      <div class="links">
+        <a href="https://github.com/heitorbaldo/PyTropical">GitHub</a>
+        <a href="https://pypi.org/project/pytropical/">PyPI (0.0.2)</a>
+      </div>
+    </article>
+    <article class="entry" id="temporalhypermotifs">
+      <h3>TemporalHypermotifs</h3>
+      <p class="soft">In development</p>
+      <p>Finds, classifies and counts recurring patterns in hypergraphs that change over time, with measures for single motifs, single layers and multilayer hypergraphs.</p>
+      <div class="links">
+        <a href="https://github.com/heitorbaldo/TemporalHypermotifs">GitHub</a>
+      </div>
+    </article>
+    <article class="entry" id="geometryspectralevo">
+      <h3>GeometrySpectralEvo</h3>
+      <p class="soft">In development</p>
+      <p>Follows a temporal graph through the spectrum of its normalized Laplacian. Each snapshot becomes a point in Wasserstein space, the whole graph becomes a curve, and the package describes the shape of that curve.</p>
+      <div class="links">
+        <a href="https://github.com/heitorbaldo/GeometrySpectralEvo">GitHub</a>
+      </div>
+    </article>
+
+    <h2>Notes and notebooks</h2>
+    <article class="entry" id="topological-dl">
+      <h3>Notes on Topological Deep Learning</h3>
+      <p>Jupyter notebooks that train neural networks to tell which random model a graph or hypergraph came from.</p>
+      <div class="links">
+        <a href="https://github.com/heitorbaldo/Notes-Topological-Deep-Learning">GitHub</a>
+      </div>
+    </article>
+    <article class="entry" id="neuroimaging">
+      <h3>Notes on Artificial Intelligence in Neuroimaging Analysis</h3>
+      <p>Jupyter notebooks with algorithms and deep learning models for fMRI, EEG and MEG data.</p>
+      <div class="links">
+        <a href="https://github.com/heitorbaldo/Notes-Artificial-Intelligence-Neuroimaging">GitHub</a>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 Heitor Baldo</span>
+      <a href="mailto:heitorbaldo@gmail.com">heitorbaldo@gmail.com</a>
+    </div>
+  </footer>
+
+</body>
+</html>

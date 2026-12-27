@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 368 450">
+<title>Directed clique complex</title>
+<rect width="368" height="450" fill="#ffffff"/>
+<defs><marker id="ar" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 .8 7 4 0 7.2z" fill="#8b0000"/></marker></defs>
+<path d="M52 70 L150 40 L196 150Z" fill="#8b0000" opacity="0.16"/>
+<path d="M52 70 L196 150 L84 190Z" fill="#8b0000" opacity="0.28"/>
+<path d="M150 40 L262 78 L196 150Z" fill="#8b0000" opacity="0.4"/>
+<path d="M262 78 L322 176 L196 150Z" fill="#8b0000" opacity="0.16"/>
+<path d="M322 176 L196 150 L178 274Z" fill="#8b0000" opacity="0.28"/>
+<path d="M196 150 L84 190 L178 274Z" fill="#8b0000" opacity="0.4"/>
+<path d="M84 190 L60 318 L178 274Z" fill="#8b0000" opacity="0.16"/>
+<path d="M60 318 L178 274 L118 430Z" fill="#8b0000" opacity="0.28"/>
+<path d="M178 274 L300 300 L232 404Z" fill="#8b0000" opacity="0.4"/>
+<path d="M178 274 L232 404 L118 430Z" fill="#8b0000" opacity="0.16"/>
+<path d="M300 300 L232 404 L320 430Z" fill="#8b0000" opacity="0.28"/>
+<path d="M61 67L141 43" stroke="#8b0000" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M153 48L193 142" stroke="#8b0000" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M60 74L188 146" stroke="#8b0000" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M159 43L253 75" stroke="#8b0000" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M256 85L202 143" stroke="#8b0000" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M54 79L82 181" stroke="#8b0000" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M92 187L188 153" stroke="#8b0000" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M267 86L317 168" stroke="#8b0000" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M205 152L313 174" stroke="#8b0000" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M195 159L179 265" stroke="#8b0000" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M91 196L171 268" stroke="#8b0000" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M315 181L185 269" stroke="#8b0000" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M187 276L291 298" stroke="#8b0000" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M302 291L320 185" stroke="#8b0000" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M82 199L62 309" stroke="#8b0000" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M170 277L68 315" stroke="#8b0000" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M181 282L229 396" stroke="#8b0000" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M295 308L237 396" stroke="#8b0000" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M64 326L114 422" stroke="#8b0000" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M127 428L223 406" stroke="#8b0000" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M175 282L121 422" stroke="#8b0000" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M241 407L311 427" stroke="#8b0000" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M301 309L319 421" stroke="#8b0000" stroke-width="1.6" marker-end="url(#ar)"/>
+<circle cx="52" cy="70" r="6" fill="#ffffff" stroke="#8b0000" stroke-width="2.4"/>
+<circle cx="150" cy="40" r="6" fill="#ffffff" stroke="#8b0000" stroke-width="2.4"/>
+<circle cx="262" cy="78" r="6" fill="#ffffff" stroke="#8b0000" stroke-width="2.4"/>
+<circle cx="322" cy="176" r="6" fill="#ffffff" stroke="#8b0000" stroke-width="2.4"/>
+<circle cx="196" cy="150" r="6" fill="#ffffff" stroke="#8b0000" stroke-width="2.4"/>
+<circle cx="84" cy="190" r="6" fill="#ffffff" stroke="#8b0000" stroke-width="2.4"/>
+<circle cx="60" cy="318" r="6" fill="#ffffff" stroke="#8b0000" stroke-width="2.4"/>
+<circle cx="178" cy="274" r="6" fill="#ffffff" stroke="#8b0000" stroke-width="2.4"/>
+<circle cx="300" cy="300" r="6" fill="#ffffff" stroke="#8b0000" stroke-width="2.4"/>
+<circle cx="232" cy="404" r="6" fill="#ffffff" stroke="#8b0000" stroke-width="2.4"/>
+<circle cx="118" cy="430" r="6" fill="#ffffff" stroke="#8b0000" stroke-width="2.4"/>
+<circle cx="320" cy="430" r="6" fill="#ffffff" stroke="#8b0000" stroke-width="2.4"/>
+</svg>
