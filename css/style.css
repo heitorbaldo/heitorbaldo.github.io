@@ -402,6 +402,7 @@ a:hover {
 .folds details > p,
 .folds details > .bullets {
   margin: 0 0 18px 24px;
+  font-size: 16px;
 }
 
 .folds details > .bullets {
